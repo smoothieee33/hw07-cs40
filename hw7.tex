@@ -1,0 +1,46 @@
+\documentclass[12pt, oneside]{article}
+
+\input{./packages.tex}
+\usepackage{enumitem}
+
+\title{{\bf Assignment 7, CMPSC 40 Spring'26}}
+\author{}
+\date{\vspace{-.5in} Due: Tuesday, 5/19 by 11:59 PM}
+
+\pagenumbering{gobble}
+
+\begin{document}
+\maketitle
+
+{\bf Submission Instructions:}
+The source LaTeX code for this file was posted on Slack with the rest of the assignment. Use Overleaf (or some other editor of your choice) to edit your copy of this document in order to {\it insert your answers} (do not delete any existing text), then generate a PDF. Upload the PDF on Gradescope by the deadline.
+
+\section*{Questions}
+\begin{enumerate}
+
+% Q1.
+\item (8 pts) Prove by induction that $\displaystyle \forall n \in \mathbb{N}, \sum_{i = 0}^{n}\; i^2 = \frac{n(n+1)(2n + 1)}{6}$. \textbf{Hint:} See the related exercise from lecture.
+
+% Q2.
+\item (8 pts) Prove by induction that $\forall n \in \mathbb{N}, 2 \mid (n^2 + n)$. \textbf{Hint:} See the related example from lecture.
+
+% Q3.
+\item (8 pts) Prove by induction that $\forall n \in \mathbb{N} \ge 10, 2^n > n^3$. \textbf{Hint:} See the related example from lecture.
+
+% Q4.
+\item (8 pts) Let Even($n$) = $\exists k \in \mathbb{Z}, 2k = n$ and Odd($n$) = $\exists k \in \mathbb{Z}, 2k + 1 = n$.
+
+  \begin{enumerate}
+    \item Prove by induction that for all $n \in \mathbb{N}$ either Even($n$) or Odd($n$) but not both. \textbf{Hint:} In the inductive step, to prove that $n$ cannot be Even/Odd, use proof by contradiction (i.e., assume there does exist some integer $k$ s.t. $... = n$ and then prove that $k$ cannot be an integer as the contradiction).
+
+    \item Prove that for all $i \in \mathbb{Z}$ either Even($i$) or Odd($i$) but not both. \textbf{Hint:} Do not use proof by induction; instead use the result from part (a) and consider how we could apply it to negative integers.
+  \end{enumerate}
+
+% Q5.
+\item (8 pts) Let $A$ be a set and $\mathcal{P}_2(A)$ be the set of all subsets of $A$ that have exactly 2 elements. Prove by induction that for every set $A$, if $A$ has $n$ elements then $\mathcal{P}_2(A)$ has $\frac{n(n - 1)}{2}$ elements. \textbf{Hint:} See the related exercise from lecture.
+
+% Q6.
+\item (8 pts) Prove by induction that for every finite set $A$ and every function $f : A \to A$, if $f$ is one-to-one then $f$ is onto. \textbf{Hint:} Do induction on the number of elements of $A$. In the inductive step, use proof by contradiction.
+
+\end{enumerate}
+\end{document}
